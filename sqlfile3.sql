@@ -1,0 +1,34 @@
+-- create database svpp;
+-- use svpp;
+--  create table department(
+--  dept_id int primary key,
+--  dept_name varchar(20) not null
+--  );
+--  
+--  create table student(
+--    std_id int primary key,
+--    std_name varchar(50) not null,
+--    age int check(age>=17),
+--    dept_id int,
+--    email varchar(100) unique,
+--    
+--    foreign key(dept_id) references department(dept_id)
+--    );
+--    
+
+-- create table course(
+--   course_id int primary key,
+--   course_name varchar(50) not null,
+--   fee decimal(10,2) default 0
+--   );
+--   
+  -- create table enrollment(
+--   enrollment_id int primary key,
+--   student_id int,
+--   course_id int,
+--   enrollment_date date default (current_date),
+--   
+--   foreign key(student_id)  references student(std_id),
+--   foreign key(course_id) references course(course_id),
+--   unique(student_id,course_id)
+--   );
